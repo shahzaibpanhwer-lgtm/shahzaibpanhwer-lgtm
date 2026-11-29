@@ -73,26 +73,6 @@
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shahzaibpanhwer-lgtm&bg_color=0D1117&color=38BDF8&line=22D3EE&point=22D3EE&area=true&area_color=22D3EE&hide_border=false&custom_title=Contribution%20Graph" alt="Activity Graph" />
-
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=shahzaibpanhwer-lgtm&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=6&margin-h=6" alt="Trophies" />
-
-</div>
-
----
-
 ## 🤝 Connect With Me
 
 <div align="center">
